@@ -1,0 +1,2 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Server\obj\Debug\net10.0\EmbeddedAttribute.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Server\obj\Debug\net10.0\ValidatableTypeAttribute.cs

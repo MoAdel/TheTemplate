@@ -1,0 +1,55 @@
+@page "/users"
+@using Application.DTOs
+@using Blazor.Server.Services
+@inject ApiClientService ApiClient
+@inject ILogger<Users> Logger
+
+<PageTitle>Users</PageTitle>
+
+<h1>Users</h1>
+
+@if (users == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Name</th>
+                <th>Status</th>
+                <th>Created</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in users)
+            {
+                <tr>
+                    <td>@user.Email</td>
+                    <td>@user.FullName</td>
+                    <td>@(user.IsActive ? "Active" : "Inactive")</td>
+                    <td>@user.CreatedAt.ToString("yyyy-MM-dd")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private IEnumerable<UserDto>? users;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            users = await ApiClient.GetAsync<IEnumerable<UserDto>>("api/users");
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Error loading users");
+        }
+    }
+}
+

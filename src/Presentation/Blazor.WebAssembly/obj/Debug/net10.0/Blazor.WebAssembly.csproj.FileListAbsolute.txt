@@ -1,0 +1,9 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\EmbeddedAttribute.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.csproj.AssemblyReference.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.AssemblyInfoInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.AssemblyInfo.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.csproj.CoreCompileInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.WebAssembly\obj\Debug\net10.0\Blazor.WebAssembly.MvcApplicationPartsAssemblyInfo.cache

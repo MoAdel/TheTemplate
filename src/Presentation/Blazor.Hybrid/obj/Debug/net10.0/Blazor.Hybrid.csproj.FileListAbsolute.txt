@@ -1,0 +1,6 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\Blazor.Hybrid.csproj.AssemblyReference.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\Blazor.Hybrid.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\Blazor.Hybrid.AssemblyInfoInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\Blazor.Hybrid.AssemblyInfo.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Presentation\Blazor.Hybrid\obj\Debug\net10.0\Blazor.Hybrid.csproj.CoreCompileInputs.cache

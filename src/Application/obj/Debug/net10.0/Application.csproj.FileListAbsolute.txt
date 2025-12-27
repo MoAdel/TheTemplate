@@ -1,0 +1,15 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.csproj.AssemblyReference.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.AssemblyInfoInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.AssemblyInfo.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.csproj.CoreCompileInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\bin\Debug\net10.0\Application.deps.json
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\bin\Debug\net10.0\Application.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\bin\Debug\net10.0\Application.pdb
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\bin\Debug\net10.0\Domain.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\bin\Debug\net10.0\Domain.pdb
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Applicat.44B5EDA2.Up2Date
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\refint\Application.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\Application.pdb
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Application\obj\Debug\net10.0\ref\Application.dll

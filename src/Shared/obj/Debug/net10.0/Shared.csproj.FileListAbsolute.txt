@@ -1,0 +1,11 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\bin\Debug\net10.0\Shared.deps.json
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\bin\Debug\net10.0\Shared.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\bin\Debug\net10.0\Shared.pdb
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.AssemblyInfoInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.AssemblyInfo.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.csproj.CoreCompileInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\refint\Shared.dll
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\Shared.pdb
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Shared\obj\Debug\net10.0\ref\Shared.dll

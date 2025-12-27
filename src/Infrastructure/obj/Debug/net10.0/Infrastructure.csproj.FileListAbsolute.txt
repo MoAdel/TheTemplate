@@ -1,0 +1,5 @@
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+D:\Development Plan\ProjectTemplate\TheTemplate\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
